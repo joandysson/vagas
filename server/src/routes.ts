@@ -1,5 +1,5 @@
 import express from 'express';
-import { DataController } from './controllers/dataController';
+import { DataController } from './controllers/DataController';
 const routes = express.Router();
 const dataController = new DataController();
 
